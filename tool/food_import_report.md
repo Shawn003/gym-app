@@ -1,0 +1,196 @@
+# Food library import report
+
+- IFCT 2017 raw foods: 527 (oils/ghee listed as 0 kcal replaced by standard values)
+- INDB 2025 dishes kept: 854 (dropped: 121 oil-inflated, 35 energy mismatch, 4 known wrong)
+- Estimates (labelled in the app): 71 (Kerala gaps, everyday fried foods, oils/ghee, reference egg)
+- Total: 1452 foods
+- File: assets/food_db/foods.json (130 KB)
+
+Hand-entered estimates (typical values, labelled 'estimate'): Kerala Parotta, Idiyappam, Tapioca, raw, Kappa (boiled tapioca), Unniyappam, Pazham pori (banana fritter), Banana chips (Kerala), Egg, hard-boiled, Poori, Bhatura, Medu vada (urad dal vada), Parippu vada (dal vada), Onion pakoda, Potato bonda, Vegetable cutlet, Fish cutlet, Kachori, Gulab jamun, Dahi vada, Chicken shawarma (roll), Chicken shawarma (plate), Alfaham (grilled chicken), Chicken mandi, Mutton mandi, Kuboos, Broasted chicken, Garlic sauce (toum), Kerala beef fry, Kerala beef curry, Kothu parotta, Chicken fried rice, Egg fried rice, Chicken noodles, Chicken momos (steamed), Chicken burger.
+
+## Dropped / skipped
+
+- IFCT left out: Tapioca: IFCT 2017 lists the raw root at 334 kJ (80 kcal) per 100 g with 75% moisture — far wetter than typical tapioca (~60%, ~160 kcal). Replaced by 'Tapioca, raw' (160 kcal) and 'Kappa (boiled tapioca)' (125 kcal) estimates.
+- IFCT Coconut oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Corn oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Cotton seed oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Gingelly oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Groundnut oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Mustard oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Palm oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Rice bran oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Safflower oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Safflower oil (blended): listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Soyabean oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Sunflower oil: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Ghee: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- IFCT Vanaspati: listed as 0 kcal (not analysed) → standard value used, labelled estimate
+- INDB dropped (fat 49.38 g/100 g, frying oil counted as eaten): Sesame toast
+- INDB dropped (known wrong): Boiled egg (Ubla anda) — 45 kcal & 4.4 g protein per 100 g; a boiled egg is ~155 kcal & 13 g
+- INDB dropped (energy 80.07 kcal vs 143 from macros): Clear tomato soup (Tamatar ka soup)
+- INDB dropped (energy 31.17 kcal vs 159 from macros): Lentil soup
+- INDB dropped (energy 47.94 kcal vs 159 from macros): Chicken consomme (Clear chicken soup)
+- INDB dropped (energy 97.81 kcal vs 152 from macros): Cream of tomato soup
+- INDB dropped (energy 127.84 kcal vs 189 from macros): Cream of green peas soup
+- INDB dropped (energy 100.54 kcal vs 154 from macros): Cream of spinach soup
+- INDB dropped (energy 59.65 kcal vs 129 from macros): Cream of mixed vegetable soup
+- INDB dropped (energy 117.28 kcal vs 181 from macros): Cream of mushroom soup
+- INDB dropped (energy 28.32 kcal vs 178 from macros): Chicken sweet corn soup
+- INDB dropped (energy 42.66 kcal vs 152 from macros): Minestrone soup
+- INDB dropped (energy 26.64 kcal vs 178 from macros): Egg drop soup
+- INDB dropped (fat 56.57 g/100 g, frying oil counted as eaten): Chinese cabbage and meat ball soup
+- INDB dropped (energy 55.61 kcal vs 192 from macros): French onion soup
+- INDB dropped (energy 35.63 kcal vs 172 from macros): Talaumein soup
+- INDB dropped (energy 49.19 kcal vs 172 from macros): Cold summer garden soup
+- INDB dropped (fat 77.61 g/100 g, frying oil counted as eaten): Poori
+- INDB dropped (fat 71.86 g/100 g, frying oil counted as eaten): Spinach poori (Palak poori)
+- INDB dropped (fat 74.6 g/100 g, frying oil counted as eaten): Methi poori
+- INDB dropped (fat 81.69 g/100 g, frying oil counted as eaten): Dal stuffed poori
+- INDB dropped (fat 81.35 g/100 g, frying oil counted as eaten): Potato stuffed poori (Aloo ki poori)
+- INDB dropped (fat 59.81 g/100 g, frying oil counted as eaten): Paneer pulao
+- INDB dropped (fat 52.08 g/100 g, frying oil counted as eaten): Spaghetti and cheese balls in tomato sauce
+- INDB dropped (fat 82.56 g/100 g, frying oil counted as eaten): Bhatura
+- INDB dropped (fat 45.3 g/100 g, frying oil counted as eaten): Onion tomato uttapam
+- INDB dropped (fat 42.59 g/100 g, frying oil counted as eaten): Besan kadhi with pakodies
+- INDB dropped (fat 63.39 g/100 g, frying oil counted as eaten): Pea kofta curry (Matar kofta curry)
+- INDB dropped (fat 61.49 g/100 g, frying oil counted as eaten): Spinach kofta curry (Palak kofta curry)
+- INDB dropped (fat 72.06 g/100 g, frying oil counted as eaten): Paneer kofta curry
+- INDB dropped (fat 67.76 g/100 g, frying oil counted as eaten): Lotus stem kofta curry (Kamal kakdi kofta curry)
+- INDB dropped (fat 67.98 g/100 g, frying oil counted as eaten): Raw banana kofta curry (Kela kofta curry)
+- INDB dropped (fat 69.62 g/100 g, frying oil counted as eaten): Cauliflower kofta curry (Phoolgobhi kofta curry)
+- INDB dropped (fat 69.4 g/100 g, frying oil counted as eaten): Cabbage kofta curry (Pattagobhi kofta curry)
+- INDB dropped (fat 69.4 g/100 g, frying oil counted as eaten): Ghiya/Lauki Kofta Curry
+- INDB dropped (fat 65.41 g/100 g, frying oil counted as eaten): Spinach paneer kofta curry (Palak paneer kofta curry)
+- INDB dropped (fat 67.24 g/100 g, frying oil counted as eaten): Vegetarian egg kofta curry
+- INDB dropped (fat 74.01 g/100 g, frying oil counted as eaten): Dum aloo
+- INDB dropped (fat 50.91 g/100 g, frying oil counted as eaten): Methi chaman
+- INDB dropped (fat 67.6 g/100 g, frying oil counted as eaten): Jackfruit sabzi (Kathal ki sabzi)
+- INDB dropped (fat 84.01 g/100 g, frying oil counted as eaten): Chilli paneer
+- INDB dropped (fat 82.76 g/100 g, frying oil counted as eaten): Paneer makhana korma
+- INDB dropped (fat 71.31 g/100 g, frying oil counted as eaten): Mutton chops
+- INDB dropped (fat 72.61 g/100 g, frying oil counted as eaten): Shammi kebab
+- INDB dropped (fat 72.62 g/100 g, frying oil counted as eaten): Scotch egg
+- INDB dropped (fat 78.89 g/100 g, frying oil counted as eaten): Chicken kebab
+- INDB dropped (fat 68.88 g/100 g, frying oil counted as eaten): Fried fish (Indian style) (Tali hui machli)
+- INDB dropped (fat 69.69 g/100 g, frying oil counted as eaten): Fried fish and Chips (English Style) (Tali hui machli aur chips)
+- INDB dropped (fat 51.91 g/100 g, frying oil counted as eaten): Tomato fish
+- INDB dropped (fat 73.83 g/100 g, frying oil counted as eaten): Boondi raita
+- INDB dropped (fat 70.4 g/100 g, frying oil counted as eaten): Dahi vadas/Dahi bhalla
+- INDB dropped (fat 70.28 g/100 g, frying oil counted as eaten): Gunjia
+- INDB dropped (fat 78.93 g/100 g, frying oil counted as eaten): Ghujia/Lavang latika
+- INDB dropped (fat 53.23 g/100 g, frying oil counted as eaten): Gulab Jamun with khoya
+- INDB dropped (fat 54.64 g/100 g, frying oil counted as eaten): Mal pua
+- INDB dropped (fat 71.84 g/100 g, frying oil counted as eaten): Potato pakora/pakoda (Aloo pakoda)
+- INDB dropped (fat 71.84 g/100 g, frying oil counted as eaten): Onion pakora/pakoda (Pyaaz ke pakode)
+- INDB dropped (fat 71.86 g/100 g, frying oil counted as eaten): Cauliflower pakora/pakoda (Phoolgobhi ke pakode)
+- INDB dropped (fat 71.86 g/100 g, frying oil counted as eaten): Mixed vegetable pakora/pakoda
+- INDB dropped (fat 76.38 g/100 g, frying oil counted as eaten): Spinach pakora/pakoda (Palak pakoda)
+- INDB dropped (fat 76.39 g/100 g, frying oil counted as eaten): Methi pakora/pakoda (Methi ke pakode)
+- INDB dropped (fat 75.86 g/100 g, frying oil counted as eaten): Egg pakora/pakoda (Ande ke pakode)
+- INDB dropped (fat 74.2 g/100 g, frying oil counted as eaten): Bread pakora/pakoda
+- INDB dropped (fat 76.05 g/100 g, frying oil counted as eaten): Paneer pakora/pakoda
+- INDB dropped (fat 67.8 g/100 g, frying oil counted as eaten): Potato bonda (Aloo bonda)
+- INDB dropped (fat 59.19 g/100 g, frying oil counted as eaten): Potato samosa (Aloo ka samosa)
+- INDB dropped (fat 64.26 g/100 g, frying oil counted as eaten): Minced meat samosa (Keema ka samosa)
+- INDB dropped (fat 63.65 g/100 g, frying oil counted as eaten): Paneer and pea samosa (Paneer matar ka samosa)
+- INDB dropped (fat 83.1 g/100 g, frying oil counted as eaten): Mathri
+- INDB dropped (fat 72.27 g/100 g, frying oil counted as eaten): Khasta kachori
+- INDB dropped (fat 71.33 g/100 g, frying oil counted as eaten): Vegetable cutlet
+- INDB dropped (fat 73.89 g/100 g, frying oil counted as eaten): Flattened rice cutlet (Chirwa cutlet/Chivda cutlet/Poha cutlet)
+- INDB dropped (fat 74 g/100 g, frying oil counted as eaten): Peanut cutlet (Mungfali ke cutlet)
+- INDB dropped (fat 70.11 g/100 g, frying oil counted as eaten): Fish cutlet (Machli ka cutlet)
+- INDB dropped (fat 71.4 g/100 g, frying oil counted as eaten): Paneer potato cutlet (Paneer aloo cutlet)
+- INDB dropped (fat 73.6 g/100 g, frying oil counted as eaten): Spinach chickpeas cutlet (Palak channa dal cutlet)
+- INDB dropped (fat 84.11 g/100 g, frying oil counted as eaten): Cheese toast
+- INDB dropped (fat 50.63 g/100 g, frying oil counted as eaten): Vegetable burger
+- INDB dropped (fat 73.72 g/100 g, frying oil counted as eaten): Vegetable seekh kebab
+- INDB dropped (fat 89.15 g/100 g, frying oil counted as eaten): Masala vada
+- INDB dropped (fat 79.82 g/100 g, frying oil counted as eaten): Peanut sago vada (Sabudana mungfali vada)
+- INDB dropped (fat 72.77 g/100 g, frying oil counted as eaten): Vegeterian scotch egg
+- INDB dropped (fat 64.63 g/100 g, frying oil counted as eaten): Spring roll
+- INDB dropped (fat 72.57 g/100 g, frying oil counted as eaten): Cheese balls
+- INDB dropped (fat 90.45 g/100 g, frying oil counted as eaten): Soyabean muthias
+- INDB dropped (fat 74.02 g/100 g, frying oil counted as eaten): Soyabean tikki
+- INDB dropped (fat 89.83 g/100 g, frying oil counted as eaten): Soyabean namak paras
+- INDB dropped (fat 78.51 g/100 g, frying oil counted as eaten): Spinach peanut namak paras (Palak moongfali namak paras)
+- INDB dropped (fat 80.04 g/100 g, frying oil counted as eaten): Gram flour and semolina chilla/cheela/savory pancake (Besan suji chilla/cheela)
+- INDB dropped (fat 82.44 g/100 g, frying oil counted as eaten): Rice moong dal cheela (Chawal aur moong dal ka cheela)
+- INDB dropped (fat 79.63 g/100 g, frying oil counted as eaten): Sweet poori (Meethi poori)
+- INDB dropped (fat 74.07 g/100 g, frying oil counted as eaten): Semolina carrot vada (Suji gajar vada)
+- INDB dropped (energy 29.76 kcal vs 185 from macros): Meat consomme (with mutton)
+- INDB dropped (energy 27.76 kcal vs 152 from macros): Consomme au julienne
+- INDB dropped (energy 29.94 kcal vs 183 from macros): Consomme au vermicelli
+- INDB dropped (energy 39.81 kcal vs 175 from macros): Green pea soup (Matar ka soup)
+- INDB dropped (energy 32.59 kcal vs 183 from macros): Spinach soup (Palak ka soup)
+- INDB dropped (energy 35.71 kcal vs 150 from macros): Mixed vegetable soup
+- INDB dropped (energy 41.13 kcal vs 211 from macros): Cheese soup
+- INDB dropped (energy 54.42 kcal vs 198 from macros): Mulligatawny soup
+- INDB dropped (energy 59.77 kcal vs 167 from macros): Cream of carrot soup
+- INDB dropped (energy 56.14 kcal vs 166 from macros): Cream of broccoli soup
+- INDB dropped (energy 60.2 kcal vs 165 from macros): Cream of potato soup
+- INDB dropped (energy 78.65 kcal vs 179 from macros): Almond soup (Badam ka soup)
+- INDB dropped (fat 59.14 g/100 g, frying oil counted as eaten): Bathua poori
+- INDB dropped (fat 71.51 g/100 g, frying oil counted as eaten): Gram flour poori (Besan poori)
+- INDB dropped (fat 52.18 g/100 g, frying oil counted as eaten): Beetroot poori (Chukandar ki poori)
+- INDB dropped (fat 57.69 g/100 g, frying oil counted as eaten): Peas poori (Matar ki poori)
+- INDB dropped (fat 57.51 g/100 g, frying oil counted as eaten): Peas kachori (Matar kachori)
+- INDB dropped (energy 116.04 kcal vs 175 from macros): Minced meat pancake (with chicken)
+- INDB dropped (energy 130.77 kcal vs 168 from macros): Mutton pulao
+- INDB dropped (energy 108.24 kcal vs 145 from macros): Chicken pulao
+- INDB dropped (known wrong): Plain dosa — 381 kcal per 100 g (dry-batter basis); a cooked plain dosa is ~180–200 kcal per 100 g
+- INDB dropped (known wrong): Appam — 22.6 g fat per 100 g; appam is low-fat (~180 kcal, ~4 g fat)
+- INDB dropped (energy 97.43 kcal vs 163 from macros): Spaghetti bolognese
+- INDB dropped (fat 43.83 g/100 g, frying oil counted as eaten): Shahi keema kofta curry
+- INDB dropped (fat 55.99 g/100 g, frying oil counted as eaten): Soya chunks sweet and sour (Nutrinugget sweet and sour)
+- INDB dropped (fat 43.8 g/100 g, frying oil counted as eaten): Vegetable yakhni
+- INDB dropped (fat 47.59 g/100 g, frying oil counted as eaten): Chicken sweet and sour
+- INDB dropped (fat 55.82 g/100 g, frying oil counted as eaten): Fish finger
+- INDB dropped (fat 49.08 g/100 g, frying oil counted as eaten): Potato kofta curry (Aloo kofta curry)
+- INDB dropped (fat 70.4 g/100 g, frying oil counted as eaten): Crispy okra/Crispy lady's fingers (Karare bhindi)
+- INDB dropped (fat 51.78 g/100 g, frying oil counted as eaten): Jackfruit/Kathal (dry)
+- INDB dropped (fat 51.79 g/100 g, frying oil counted as eaten): Yam fried (Zimikand/Suran fried)
+- INDB dropped (fat 44.14 g/100 g, frying oil counted as eaten): Creamed spinach and mushroom
+- INDB dropped (fat 40.15 g/100 g, frying oil counted as eaten): Gulab jamun with milk powder
+- INDB dropped (fat 57.61 g/100 g, frying oil counted as eaten): Masala onion pakora/pakoda (Pyaaz ke pakode)
+- INDB dropped (fat 71.01 g/100 g, frying oil counted as eaten): Masala green chilli pakora/pakoda (Hari mirch kay pakode)
+- INDB dropped (fat 60.98 g/100 g, frying oil counted as eaten): Chicken pakora/pakoda
+- INDB dropped (fat 59.52 g/100 g, frying oil counted as eaten): Fish pakora/pakoda
+- INDB dropped (fat 69.38 g/100 g, frying oil counted as eaten): Paneer cutlet
+- INDB dropped (fat 56.97 g/100 g, frying oil counted as eaten): Sago cutlet/vadas (Sabudana cutlet/vadas)
+- INDB dropped (fat 50.94 g/100 g, frying oil counted as eaten): Poshtik cutlet
+- INDB dropped (fat 60.25 g/100 g, frying oil counted as eaten): Egg cutlet (Anda cutlet)
+- INDB dropped (fat 54.47 g/100 g, frying oil counted as eaten): Minced meat cutlet
+- INDB dropped (fat 42.22 g/100 g, frying oil counted as eaten): Vegetable samosa
+- INDB dropped (fat 76.32 g/100 g, frying oil counted as eaten): Plain urad dal vada (Uzunne vada/Minapa garelu/Ulundu vadai/Medu vada)
+- INDB dropped (fat 71.62 g/100 g, frying oil counted as eaten): Masala urad dal vada
+- INDB dropped (fat 54.24 g/100 g, frying oil counted as eaten): Potato aigrettes
+- INDB dropped (fat 83.12 g/100 g, frying oil counted as eaten): Pearl millet mathri (Bajra mathri)
+- INDB dropped (fat 67.19 g/100 g, frying oil counted as eaten): Fermented bengal gram vada (Khameerikrit/Ufna hua channa dal ka vada)
+- INDB dropped (fat 56.58 g/100 g, frying oil counted as eaten): Poshtik namak paras
+- INDB dropped (fat 51.71 g/100 g, frying oil counted as eaten): Coconut pickle (Nariyal ka aachar)
+- INDB dropped (fat 58.18 g/100 g, frying oil counted as eaten): Fish orly
+- INDB dropped (known wrong): Rice puttu (Ari puttu) — 82 kcal & 12 g carbs per 100 g; puttu is ~170–200 kcal
+- INDB dropped (fat 42.53 g/100 g, frying oil counted as eaten): Banana appam
+- INDB dropped (fat 61.65 g/100 g, frying oil counted as eaten): Veg manchurian
+- INDB dropped (fat 48.22 g/100 g, frying oil counted as eaten): Rice murukku
+- INDB dropped (fat 47.91 g/100 g, frying oil counted as eaten): Bhel puri
+- INDB dropped (fat 46.55 g/100 g, frying oil counted as eaten): Spicy corn chaat
+- INDB dropped (fat 54.41 g/100 g, frying oil counted as eaten): Jackfruit fritters (Ponsa mulik/Kathal ka pakora)
+- INDB dropped (fat 70.46 g/100 g, frying oil counted as eaten): Banana chips (Kele ke chips)
+- INDB dropped (energy 37.32 kcal vs 127 from macros): Curried Cauliflower soup
+- INDB dropped (energy 55.99 kcal vs 191 from macros): Millet soup
+- INDB dropped (fat 60.08 g/100 g, frying oil counted as eaten): Sev (Omapodi/Karapusa)
+- INDB dropped (fat 72.11 g/100 g, frying oil counted as eaten): Papdi
+- INDB dropped (fat 40.25 g/100 g, frying oil counted as eaten): Bread roll
+- INDB dropped (energy 28.78 kcal vs 137 from macros): Classic seasoned black beans
+- INDB dropped (energy 109.18 kcal vs 282 from macros): Brown sauce
+- INDB dropped (energy 289.79 kcal vs 352 from macros): Bengal 5 Spice Blend (Panch Phoran)
+- Estimate skipped (already covered): Fish Curry
+- Estimate skipped (already covered): Idli
+- Estimate skipped (already covered): Vada
+- Estimate skipped (already covered): Paratha
+- Estimate skipped (already covered): Kappa
+- Estimate skipped (already covered): Meen Curry
+- Estimate skipped (already covered): Egg Curry
+- Estimate skipped (already covered): Avial
+- Estimate skipped (already covered): Mango Pickle

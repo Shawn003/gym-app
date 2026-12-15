@@ -1,0 +1,5 @@
+tags:
+  # Tests that read your real backups in test/fixtures/*_real.json. That
+  # personal data is kept out of git, so on a fresh clone run:
+  #   flutter test -x real-data
+  real-data:
